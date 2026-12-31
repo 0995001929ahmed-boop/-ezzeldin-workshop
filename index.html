@@ -2,139 +2,57 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#111111">
+<meta name="theme-color" content="#171717">
 <title>عزالدين الطاهر | لمعدات الورش</title>
 <style>
-:root{--black:#111;--yellow:#ffc400;--white:#fff;--muted:#777;--line:#e9e9e9}
-*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f7f7f7;color:#171717}
-a{color:inherit;text-decoration:none}button,input,select{font:inherit}
-.top{background:#111;color:#eee;padding:9px 5%;font-size:13px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
-header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
-.nav{max-width:1200px;margin:auto;padding:14px 20px;display:flex;align-items:center;gap:22px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:900;white-space:nowrap}
-.mark{background:var(--yellow);color:#111;width:43px;height:43px;border-radius:10px;display:grid;place-items:center;font-size:23px}
-.logo small{display:block;color:#777;font-size:11px;margin-top:3px}
-.search{flex:1;display:flex;background:#f3f3f3;border:1px solid #eee;border-radius:9px;overflow:hidden}
-.search input{border:0;background:transparent;padding:12px;width:100%;outline:0}
-.search button{border:0;background:var(--yellow);padding:0 18px;font-weight:bold;cursor:pointer}
-.cartbtn{border:0;background:#111;color:#fff;padding:12px 16px;border-radius:9px;cursor:pointer;white-space:nowrap}
-.hero{background:linear-gradient(110deg,#111 0%,#222 65%,#383021 100%);color:#fff;overflow:hidden}
-.hero-inner{max-width:1200px;margin:auto;padding:58px 22px 54px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:25px}
-.eyebrow{color:var(--yellow);font-weight:bold;font-size:14px}
-h1{font-size:clamp(30px,5vw,52px);line-height:1.35;margin:12px 0}
-.hero p{color:#d0d0d0;line-height:1.9;max-width:610px}
-.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
-.btn{display:inline-block;padding:13px 20px;border-radius:8px;font-weight:bold}
-.primary{background:var(--yellow);color:#111}.outline{border:1px solid #777;color:#fff}
-.hero-art{min-height:210px;display:grid;place-items:center}
-.gear{width:210px;height:210px;border:17px dashed #ffc400;border-radius:50%;display:grid;place-items:center;color:#ffc400;font-size:75px;transform:rotate(-8deg)}
-.stats{max-width:1160px;margin:-22px auto 0;position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:0 18px}
-.stat{background:#fff;border:1px solid var(--line);border-radius:10px;padding:17px;text-align:center;box-shadow:0 5px 20px #00000008}
-.stat b{display:block;font-size:20px}.stat span{color:#777;font-size:12px}
-main{max-width:1200px;margin:36px auto;padding:0 18px}
-.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:18px}
-.section-head h2{margin:0;font-size:25px}.section-head p{color:#777;margin:7px 0 0;font-size:13px}
-.categories{display:flex;gap:9px;overflow:auto;padding:3px 0 18px}
-.chip{border:1px solid #ddd;background:#fff;border-radius:30px;padding:10px 17px;white-space:nowrap;cursor:pointer}
-.chip.active,.chip:hover{background:#111;color:#ffc400;border-color:#111}
-.tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:8px 0 18px}
-.tools select{padding:10px;border:1px solid #ddd;border-radius:8px;background:#fff}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
-.card{background:#fff;border:1px solid #e9e9e9;border-radius:12px;overflow:hidden;transition:.2s}
-.card:hover{transform:translateY(-3px);box-shadow:0 10px 25px #0000000c}
-.photo{height:165px;background:linear-gradient(135deg,#eee,#f9f9f9);display:grid;place-items:center;color:#aaa;font-size:44px;position:relative}
-.photo img{width:100%;height:100%;object-fit:contain;padding:12px}
-.brand{position:absolute;top:10px;right:10px;background:#111;color:#ffc400;padding:5px 8px;border-radius:5px;font-size:10px;font-weight:bold}
-.info{padding:13px}.info h3{font-size:15px;margin:0 0 8px;min-height:42px;line-height:1.5}
-.code{font-size:11px;color:#888}.price{font-weight:bold;color:#111;margin:11px 0}
-.price em{font-style:normal;color:#777;font-size:12px;font-weight:normal}
-.card-actions{display:flex;gap:7px}.card-actions button{flex:1;border:0;border-radius:7px;padding:10px;cursor:pointer;font-weight:bold}
-.add{background:var(--yellow)}.quick{background:#f0f0f0}
-.empty{grid-column:1/-1;background:#fff;padding:35px;text-align:center;border-radius:12px;color:#777}
-.how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:25px 0 45px}
-.step{background:#fff;padding:20px;border-radius:11px;border:1px solid var(--line)}
-.step b{display:block;font-size:16px;margin-bottom:8px}.step p{color:#777;font-size:13px;line-height:1.8;margin:0}
-footer{background:#111;color:#eee;margin-top:50px;padding:35px 20px}
-.foot{max-width:1160px;margin:auto;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}
-footer p{color:#bbb;line-height:1.8;font-size:13px}
-.wa-float{position:fixed;bottom:18px;left:18px;background:#19b85b;color:#fff;padding:14px 18px;border-radius:40px;font-weight:bold;box-shadow:0 5px 18px #0003;z-index:20}
-.overlay{display:none;position:fixed;inset:0;background:#0008;z-index:30}.overlay.show{display:block}
-.drawer{position:absolute;left:0;top:0;height:100%;width:min(430px,94vw);background:#fff;padding:20px;overflow:auto}
-.drawer-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #eee;padding-bottom:14px}
-.close{border:0;background:#eee;border-radius:7px;padding:8px 12px;cursor:pointer}
-.cart-row{display:flex;justify-content:space-between;gap:10px;padding:14px 0;border-bottom:1px solid #eee}
-.qty{display:flex;align-items:center;gap:9px;margin-top:7px}.qty button{border:0;background:#eee;padding:4px 9px;border-radius:5px}
-.checkout{width:100%;border:0;background:var(--yellow);padding:14px;border-radius:8px;font-weight:bold;margin-top:18px;cursor:pointer}
-.note{font-size:12px;color:#777;line-height:1.7}
-@media(max-width:850px){.grid{grid-template-columns:repeat(3,1fr)}.hero-inner{grid-template-columns:1fr}.hero-art{display:none}}
-@media(max-width:600px){.nav{gap:9px;padding:10px}.logo small{display:none}.logo{font-size:13px}.mark{width:36px;height:36px}.search{order:3;flex-basis:100%}.nav{flex-wrap:wrap}.cartbtn{margin-right:auto}.grid{grid-template-columns:repeat(2,1fr);gap:9px}.photo{height:130px}.info{padding:10px}.info h3{font-size:13px}.card-actions button{font-size:11px;padding:9px 4px}.stats{grid-template-columns:repeat(3,1fr);gap:6px}.stat{padding:12px 4px}.stat b{font-size:16px}.stat span{font-size:10px}.how{grid-template-columns:1fr}.hero-inner{padding:40px 20px}.hero p{font-size:14px}}
-</style>
-</head>
+:root{--ink:#171717;--yellow:#ffd21c;--paper:#f6f6f3;--muted:#777;--line:#e7e7e2;--green:#16834b}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,Arial,sans-serif}
+a{color:inherit;text-decoration:none}button,input{font:inherit}.top{background:#111;color:#fff;padding:10px 5%;display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:13px}.top b{color:var(--yellow)}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.head{max-width:1200px;margin:auto;padding:15px 20px;display:flex;align-items:center;gap:18px}.logo{display:flex;align-items:center;gap:10px;min-width:210px}.mark{width:43px;height:43px;background:var(--yellow);border-radius:12px;display:grid;place-items:center;font-weight:1000;font-size:20px}.logo strong{display:block;font-size:18px}.logo small{color:var(--muted)}nav{display:flex;gap:18px;margin-inline-start:auto;font-size:14px}nav a:hover{color:#b18b00}.cartbtn,.primary{border:0;border-radius:10px;background:var(--yellow);padding:12px 16px;font-weight:800;cursor:pointer}.cartbtn span{background:#111;color:#fff;border-radius:20px;padding:2px 7px;margin-right:5px}
+.hero{background:#171717;color:#fff;overflow:hidden}.hero-inner{max-width:1200px;margin:auto;padding:52px 22px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:30px}.eyebrow{color:var(--yellow);font-weight:800}.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.35;margin:12px 0}.hero p{color:#c9c9c9;line-height:1.9;max-width:580px}.hero-art{min-height:230px;border:1px solid #444;border-radius:22px;background:radial-gradient(circle at 50% 50%,#3a3a3a,#202020 60%);display:grid;place-items:center;position:relative}.gear{font-size:120px;color:var(--yellow);filter:drop-shadow(0 10px 22px #000);opacity:.95}.hero-tag{position:absolute;bottom:18px;right:18px;left:18px;text-align:center;background:#111d;padding:12px;border:1px solid #555;border-radius:12px;font-weight:800}
+.wrap{max-width:1200px;margin:auto;padding:28px 20px}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:-1px}.feature{background:#fff;border:1px solid var(--line);padding:16px;border-radius:12px}.feature b{display:block;margin-bottom:5px}.feature small{color:var(--muted)}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin:34px 0 16px}.section-head h2{margin:0;font-size:25px}.section-head p{margin:5px 0 0;color:var(--muted);font-size:13px}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}.search{flex:1;min-width:200px;border:1px solid #ddd;border-radius:10px;padding:13px 15px;background:#fff;outline:none}.filter{border:1px solid #ddd;background:#fff;border-radius:10px;padding:12px 14px;cursor:pointer}.filter.active{background:#171717;color:#fff;border-color:#171717}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;min-width:0}.photo{height:165px;background:linear-gradient(145deg,#f1f1ed,#ddd);display:grid;place-items:center;position:relative}.photo .symbol{font-size:54px;color:#777}.photo em{position:absolute;top:10px;right:10px;background:var(--yellow);font-style:normal;font-size:11px;font-weight:900;padding:5px 8px;border-radius:6px}.cardbody{padding:13px;display:flex;flex-direction:column;flex:1}.brand{color:#8a6c00;font-size:11px;font-weight:900;letter-spacing:.5px}.card h3{font-size:15px;margin:7px 0;line-height:1.5}.price{color:var(--muted);font-size:12px;margin:0 0 12px}.add{margin-top:auto;background:#171717;color:#fff;border:0;border-radius:8px;padding:10px;cursor:pointer;font-weight:700}.add:hover{background:#333}
+.empty{grid-column:1/-1;text-align:center;background:#fff;border:1px dashed #ccc;padding:30px;border-radius:12px;color:var(--muted)}
+footer{background:#111;color:#eee;margin-top:40px}.foot{max-width:1200px;margin:auto;padding:28px 20px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot small{color:#aaa;line-height:2}.wa{display:inline-block;background:#1fae60;color:white;padding:11px 15px;border-radius:9px;font-weight:800}
+.drawer{position:fixed;inset:0;background:#0008;z-index:10;display:none;justify-content:flex-end}.drawer.open{display:flex}.panel{background:#fff;width:min(430px,100%);height:100%;padding:20px;overflow:auto}.panelhead{display:flex;justify-content:space-between;align-items:center}.close{border:0;background:#eee;border-radius:8px;padding:8px 12px}.cartrow{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:13px 0;gap:10px}.qty{display:flex;align-items:center;gap:8px}.qty button{border:1px solid #ddd;background:#fff;border-radius:6px;width:28px;height:28px}.send{width:100%;margin-top:20px;background:var(--green);color:#fff;border:0;border-radius:10px;padding:14px;font-weight:900}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.hero-inner{grid-template-columns:1fr}.hero-art{min-height:170px}.gear{font-size:85px}nav{display:none}.logo{min-width:0}.features{grid-template-columns:1fr}}
+@media(max-width:420px){.grid{gap:9px}.photo{height:130px}.cardbody{padding:10px}.card h3{font-size:13px}.head{padding:12px}.logo strong{font-size:15px}}
+</style></head>
 <body>
-<div class="top"><span>عزالدين الطاهر لمعدات الورش</span><span>الخرطوم – السجانة | الطلبات عبر واتساب</span></div>
-<header><div class="nav">
-<a class="logo" href="#"><span class="mark">ع</span><span>عزالدين الطاهر<small>لمعدات الورش</small></span></a>
-<div class="search"><input id="search" placeholder="ابحث عن منتج أو كود..."><button onclick="render()">بحث</button></div>
-<button class="cartbtn" onclick="openCart()">السلة <span id="cartCount">0</span></button>
-</div></header>
-<section class="hero"><div class="hero-inner">
-<div><div class="eyebrow">معدات وأدوات الورش</div><h1>كل العِدَد التي تحتاجها<br>في مكان واحد</h1>
-<p>تسوّق معدات الورش والأدوات اليدوية والكهربائية من أشهر العلامات التجارية. أضف منتجاتك للسلة وأرسل طلبك مباشرة عبر واتساب.</p>
-<div class="hero-actions"><a class="btn primary" href="#products">تسوّق المنتجات</a><a class="btn outline" href="https://wa.me/249911161218">تواصل معنا</a></div></div>
-<div class="hero-art"><div class="gear">⚙</div></div>
-</div></section>
-<div class="stats"><div class="stat"><b>منتجات متنوعة</b><span>معدات وأدوات الورش</span></div><div class="stat"><b>طلب سهل</b><span>عبر واتساب مباشرة</span></div><div class="stat"><b>السعر عند التواصل</b><span>تأكيد سعر اليوم</span></div></div>
-<main>
-<section id="products"><div class="section-head"><div><h2>تسوّق حسب العلامة التجارية</h2><p>اختار الشركة أو ابحث عن المنتج المطلوب</p></div></div>
-<div class="categories" id="categories"></div>
-<div class="section-head"><div><h2>المنتجات</h2><p id="resultText">تصفح المنتجات المتاحة</p></div></div>
-<div class="tools"><select id="sort" onchange="render()"><option value="default">الترتيب الافتراضي</option><option value="name">الاسم: أ – ي</option></select></div>
-<div class="grid" id="grid"></div>
-</section>
-<section><div class="section-head"><div><h2>كيف تطلب؟</h2><p>خطوات بسيطة لإرسال طلبك</p></div></div>
-<div class="how"><div class="step"><b>١. اختار المنتج</b><p>تصفح الأقسام أو استخدم البحث للوصول للمنتج المطلوب.</p></div><div class="step"><b>٢. أضف للسلة</b><p>حدد المنتجات والكميات التي تحتاجها في طلب واحد.</p></div><div class="step"><b>٣. أرسل عبر واتساب</b><p>أرسل الطلب برسالة جاهزة وسنؤكد لك السعر والتوفر.</p></div></div></section>
-</main>
-<footer><div class="foot"><div><h3>عزالدين الطاهر لمعدات الورش</h3><p>معدات وأدوات الورش – الخرطوم، السجانة.</p></div><div><b>تواصل معنا</b><p>واتساب: 0911161218<br>واتساب إضافي: 0925001116</p></div></div></footer>
-<a class="wa-float" href="https://wa.me/249911161218">واتساب</a>
-<div class="overlay" id="overlay" onclick="if(event.target===this)closeCart()"><div class="drawer"><div class="drawer-head"><h3>سلة الطلب</h3><button class="close" onclick="closeCart()">إغلاق ✕</button></div><div id="cartItems"></div><p class="note">السعر عند التواصل. سنؤكد لك السعر والتوفر عبر واتساب.</p><button class="checkout" onclick="checkout()">إرسال الطلب عبر واتساب</button></div></div>
+<div class="top"><span>الخرطوم – السجانة</span><span>للطلب والاستفسار: <b>0911161218</b> | <b>0925001116</b></span></div>
+<header><div class="head"><a class="logo" href="#"><div class="mark">ع</div><div><strong>عزالدين الطاهر</strong><small>لمعدات الورش</small></div></a><nav><a href="#products">المنتجات</a><a href="#brands">العلامات التجارية</a><a href="#contact">اتصل بنا</a></nav><button class="cartbtn" onclick="openCart()">السلة <span id="count">0</span></button></div></header>
+<section class="hero"><div class="hero-inner"><div><div class="eyebrow">معدات الورش والأدوات الصناعية</div><h1>كل العِدد البتحتاجها<br>في مكان واحد</h1><p>عزالدين الطاهر لمعدات الورش — نوفر ليك أدوات ومعدات عملية من أشهر العلامات التجارية. اختار منتجاتك وأرسل طلبك مباشرة عبر واتساب.</p><a class="primary" href="#products">تصفح المنتجات ←</a></div><div class="hero-art"><div class="gear">⚙</div><div class="hero-tag">جودة • قوة • لأعمال تدوم</div></div></div></section>
+<main class="wrap"><div class="features"><div class="feature"><b>🧰 تشكيلة متنوعة</b><small>معدات وأدوات للورش والاستخدام المهني</small></div><div class="feature"><b>📲 طلب سهل عبر واتساب</b><small>أرسل قائمة مشترياتك في رسالة واحدة</small></div><div class="feature"><b>🤝 السعر عند التواصل</b><small>تواصل معنا لمعرفة السعر والتوفر</small></div></div>
+<div class="section-head" id="brands"><div><h2>تسوق حسب العلامة التجارية</h2><p>اختار العلامة لعرض منتجاتها</p></div></div>
+<div class="controls" id="brandFilters"><button class="filter active" data-brand="الكل">الكل</button><button class="filter" data-brand="INGCO">INGCO</button><button class="filter" data-brand="EDON">EDON</button><button class="filter" data-brand="TOTAL">TOTAL</button><button class="filter" data-brand="BOSCH">BOSCH</button><button class="filter" data-brand="MAYAR">MAYAR</button><button class="filter" data-brand="CROWN">CROWN</button></div>
+<div class="section-head" id="products"><div><h2>منتجاتنا</h2><p>ابحث باسم المنتج أو تصفح القائمة</p></div></div>
+<div class="controls"><input class="search" id="search" placeholder="ابحث عن منتج أو موديل..."><select class="filter" id="category"><option value="الكل">كل الأقسام</option><option>ماكينات لحام</option><option>معدات كهربائية</option><option>أدوات يدوية</option><option>معدات أخرى</option></select></div>
+<div class="grid" id="grid"></div></main>
+<footer id="contact"><div class="foot"><div><b>عزالدين الطاهر لمعدات الورش</b><br><small>الخرطوم – السجانة<br>السعر عند التواصل</small></div><div><b>تواصل معنا</b><br><small>0911161218<br>0925001116</small></div><a class="wa" href="https://wa.me/249911161218" target="_blank">تواصل عبر واتساب</a></div></footer>
+<div class="drawer" id="drawer" onclick="if(event.target.id==='drawer')closeCart()"><div class="panel"><div class="panelhead"><h2>سلة الطلبات</h2><button class="close" onclick="closeCart()">إغلاق</button></div><div id="cartItems"></div><button class="send" onclick="sendOrder()">إرسال الطلب عبر واتساب</button></div></div>
 <script>
-const brands=["كل المنتجات","INGCO","EDON","TOTAL","BOSCH","MAYAR","CROWN"];
-// أضف المنتجات الفعلية داخل هذه القائمة، ويمكن وضع مسار الصورة في image.
 const products=[
- {id:1,name:"مسدس برشام INGCO",brand:"INGCO",code:"",image:""},
- {id:2,name:"أزاميل خشب INGCO",brand:"INGCO",code:"",image:""},
- {id:3,name:"مغناطيس لحام",brand:"",code:"",image:""},
- {id:4,name:"كماشات INGCO",brand:"INGCO",code:"",image:""},
- {id:5,name:"مفاتيح وأدوات يدوية",brand:"INGCO",code:"",image:""}
+["MAYAR","ماكينة لحام ميار 300 أمبير","ماكينات لحام","⚡"],["MAYAR","ماكينة لحام ميار 400 أمبير","ماكينات لحام","⚡"],["MAYAR","ماكينة لحام ميار 500 أمبير","ماكينات لحام","⚡"],["MAYAR","ماكينة لحام ميار 630 أمبير","ماكينات لحام","⚡"],
+["TOTAL","ديسك حديد 14 بوصة","معدات كهربائية","◉"],["TOTAL","مسدس بوهيه محمول","معدات كهربائية","🎯"],["TOTAL","هوفر هواء","معدات كهربائية","〰"],["TOTAL","مقص سيراميك","معدات أخرى","▱"],
+["TOTAL","ماكينة لحام PPR مقاس 2 بوصة","معدات أخرى","♨"],["EDON","ماكينة لحام خضراء 2 بوصة","معدات أخرى","♨"],["INGCO","زرادية كوابل","أدوات يدوية","⌁"],["INGCO","جاك همر 1400 واط","معدات كهربائية","🔨"],
+["INGCO","سلم 3 درج","معدات أخرى","▤"],["INGCO","سلم 4 درج","معدات أخرى","▤"],["INGCO","سلم 5 درج","معدات أخرى","▤"],["INGCO","سلم 6 درج","معدات أخرى","▤"],
+["INGCO","سلم 4 متر","معدات أخرى","▤"],["INGCO","سلم 1.4 متر","معدات أخرى","▤"],["INGCO","سلم 1.7 متر","معدات أخرى","▤"],["CROWN","معدات وأدوات CROWN","معدات كهربائية","🛠"]
 ];
-let active="كل المنتجات",cart={};
-function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-function drawCategories(){document.getElementById("categories").innerHTML=brands.map(b=>`<button class="chip ${active===b?'active':''}" onclick="active='${b}';drawCategories();render()">${b}</button>`).join("")}
-function render(){
- let q=document.getElementById("search").value.trim().toLowerCase();
- let list=products.filter(p=>(active==="كل المنتجات"||p.brand===active)&&(!q||(p.name+" "+p.code+" "+p.brand).toLowerCase().includes(q)));
- if(document.getElementById("sort").value==="name")list.sort((a,b)=>a.name.localeCompare(b.name,"ar"));
- document.getElementById("resultText").textContent=`${list.length} منتج`;
- document.getElementById("grid").innerHTML=list.length?list.map(p=>`<article class="card"><div class="photo">${p.image?`<img src="${esc(p.image)}" alt="${esc(p.name)}">`:"🛠"}${p.brand?`<span class="brand">${esc(p.brand)}</span>`:""}</div><div class="info"><h3>${esc(p.name)}</h3><div class="code">${p.code?"الكود: "+esc(p.code):"معدات وأدوات الورش"}</div><div class="price">السعر عند التواصل</div><div class="card-actions"><button class="add" onclick="add(${p.id})">أضف للسلة</button><button class="quick" onclick="quick(${p.id})">اطلب</button></div></div></article>`).join(""):`<div class="empty">لا توجد منتجات مطابقة حالياً. تواصل معنا عبر واتساب للاستفسار عن التوفر.</div>`;
-}
-function add(id){cart[id]=(cart[id]||0)+1;updateCart();openCart()}
-function quick(id){cart[id]=(cart[id]||0)+1;updateCart();checkout()}
-function updateCart(){
- let n=Object.values(cart).reduce((a,b)=>a+b,0);document.getElementById("cartCount").textContent=n;
- document.getElementById("cartItems").innerHTML=n?Object.entries(cart).map(([id,qty])=>{let p=products.find(x=>x.id==id);return `<div class="cart-row"><div><b>${esc(p.name)}</b><div class="note">السعر عند التواصل</div><div class="qty"><button onclick="change(${id},-1)">−</button>${qty}<button onclick="change(${id},1)">+</button></div></div><button class="close" onclick="removeItem(${id})">حذف</button></div>`}).join(""):"<p>السلة فارغة حالياً.</p>";
-}
-function change(id,d){cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];updateCart()}
-function removeItem(id){delete cart[id];updateCart()}
-function openCart(){document.getElementById("overlay").classList.add("show")}
-function closeCart(){document.getElementById("overlay").classList.remove("show")}
-function checkout(){
- if(!Object.keys(cart).length){openCart();return}
- let lines=["السلام عليكم، داير أطلب المنتجات التالية من متجر عزالدين الطاهر لمعدات الورش:"];
- Object.entries(cart).forEach(([id,qty])=>{let p=products.find(x=>x.id==id);lines.push(`- ${p.name} | الكمية: ${qty}`)});
- lines.push("الرجاء تأكيد السعر والتوفر والتوصيل. شكراً.");
- window.open("https://wa.me/249911161218?text="+encodeURIComponent(lines.join("\\n")),"_blank");
-}
-document.getElementById("search").addEventListener("keydown",e=>{if(e.key==="Enter")render()});
-drawCategories();render();updateCart();
-</script>
-</body></html>
+let brand="الكل",cart={};
+const grid=document.getElementById("grid");
+function render(){let q=document.getElementById("search").value.trim().toLowerCase(),cat=document.getElementById("category").value;
+let rows=products.map((p,i)=>({...{brand:p[0],name:p[1],cat:p[2],icon:p[3],id:i}})).filter(p=>(brand==="الكل"||p.brand===brand)&&(cat==="الكل"||p.cat===cat)&&(!q||(p.name+" "+p.brand).toLowerCase().includes(q)));
+grid.innerHTML=rows.length?rows.map(p=>`<article class="card"><div class="photo"><em>${p.brand}</em><span class="symbol">${p.icon}</span></div><div class="cardbody"><span class="brand">${p.brand}</span><h3>${p.name}</h3><p class="price">السعر عند التواصل</p><button class="add" onclick="add(${p.id})">أضف إلى السلة</button></div></article>`).join(""):`<div class="empty">ما لقينا منتجات مطابقة للبحث.</div>`}
+document.querySelectorAll("[data-brand]").forEach(b=>b.onclick=()=>{brand=b.dataset.brand;document.querySelectorAll("[data-brand]").forEach(x=>x.classList.toggle("active",x===b));render()});
+document.getElementById("search").oninput=render;document.getElementById("category").onchange=render;
+function add(id){cart[id]=(cart[id]||0)+1;updateCount()}
+function updateCount(){document.getElementById("count").textContent=Object.values(cart).reduce((a,b)=>a+b,0)}
+function openCart(){document.getElementById("drawer").classList.add("open");drawCart()}
+function closeCart(){document.getElementById("drawer").classList.remove("open")}
+function drawCart(){let el=document.getElementById("cartItems"),ids=Object.keys(cart);el.innerHTML=ids.length?ids.map(id=>`<div class="cartrow"><span>${products[id][1]}<br><small>${products[id][0]}</small></span><div class="qty"><button onclick="change(${id},-1)">−</button><b>${cart[id]}</b><button onclick="change(${id},1)">+</button></div></div>`).join(""):"<p>السلة فارغة حالياً.</p>"}
+function change(id,n){cart[id]+=n;if(cart[id]<=0)delete cart[id];updateCount();drawCart()}
+function sendOrder(){let ids=Object.keys(cart);if(!ids.length){alert("أضف منتجاً للسلة أولاً");return}let lines=ids.map(id=>`• ${products[id][1]} — الكمية: ${cart[id]}`);let msg="السلام عليكم، داير أطلب المنتجات التالية من عزالدين الطاهر لمعدات الورش:\n"+lines.join("\n")+"\nالرجاء إفادتي بالأسعار والتوفر.";location.href="https://wa.me/249911161218?text="+encodeURIComponent(msg)}
+render();
+</script></body></html>
